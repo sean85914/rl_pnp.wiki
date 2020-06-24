@@ -18,3 +18,8 @@ For pixel that does not contain a corresponding point, we simply leaves black (i
 
 The conversion is illustrated as the following
 <img src="https://github.com/sean85914/rl_pnp/blob/master/src/grasp_suck/img/conversion.png">
+
+- Related Code
+
+  - [Get P^{workspace}](https://github.com/sean85914/rl_pnp/blob/master/src/visual_system/src/pc_transform_two_cams.cpp#L258)
+  - [Convert Point Cloud to Images](https://github.com/sean85914/rl_pnp/blob/master/src/grasp_suck/src/utils.py#L91)
